@@ -40,10 +40,6 @@ A beginner-friendly project created to practice my programming skills.
 
 ## 📫 Connect With Me
 
-- Email: your-email@example.com
-- GitHub: https://github.com/your-username
-
----
 
 > "Every expert was once a beginner."
 
